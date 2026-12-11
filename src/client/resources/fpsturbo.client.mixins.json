@@ -1,0 +1,15 @@
+{
+	"required": false,
+	"package": "com.fpsturbo.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"FramerateLimitTrackerMixin",
+		"MinecraftMixin"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "fpsturbo",
+	"version": "${version}",
+	"name": "FPS Turbo",
+	"description": "In-game performance settings screen with presets, dynamic FPS, background FPS limiter and an Iris bridge for shader packs.",
+	"authors": [
+		"FPS Turbo authors"
+	],
+	"license": "MIT",
+	"icon": "assets/fpsturbo/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.fpsturbo.client.FpsTurboClient"
+		]
+	},
+	"mixins": [
+		"fpsturbo.client.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"iris": "*"
+	}
+}
